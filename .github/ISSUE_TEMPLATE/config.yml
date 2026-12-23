@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Tải bản mới nhất
+    url: https://github.com/DarkZyno201097/APR/releases/latest
+    about: Kiểm xem lỗi đã được sửa ở bản mới chưa

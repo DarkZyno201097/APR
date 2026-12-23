@@ -1,0 +1,39 @@
+name: Báo lỗi
+description: App chạy sai, tự đóng hoặc hiện thông báo lạ
+title: "[Lỗi] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nội dung ở đây công khai. **Đừng đăng mã cài đặt, tệp `.pcbrkey` hoặc ảnh bo mạch riêng tư.**
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản
+      description: Số trên thanh tiêu đề của app
+      placeholder: v1.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước gây lỗi
+      placeholder: |
+        1. Mở tab 02
+        2. Nhấn W
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Điều đã xảy ra
+      description: Chép thông báo lỗi nếu có
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10"]

@@ -1,0 +1,9 @@
+PHẦN MỀM CÓ BẢN QUYỀN — CẤM SAO CHÉP
+
+Avionics PCB Reverse thuộc quyền sở hữu của Chanh Dinh. Bạn chỉ được dùng trên đúng máy đã được cấp key.
+
+Nghiêm cấm sao chép, chia sẻ, bẻ khóa, dịch ngược, hoặc dùng mã của phần mềm này, kể cả bằng công cụ AI, để làm sản phẩm hay tính năng khác khi chưa có văn bản đồng ý của tác giả.
+
+Mỗi key có số seri và gắn với một máy. Người vi phạm phải chịu trách nhiệm trước pháp luật và bồi thường thiệt hại.
+
+Các thành phần mã nguồn mở đi kèm (Qt, Git và những thành phần khác) theo giấy phép riêng của chúng, ghi trong tệp THIRD_PARTY_NOTICES.txt. Điều khoản trên không hạn chế các quyền mà những giấy phép đó cho bạn.
