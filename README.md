@@ -25,12 +25,15 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 
 - **Ảnh đúng kích thước thật.** Nắn ảnh theo bốn góc bo và số đo bằng thước kẹp, căn hai mặt TOP và BOTTOM trùng nhau.
 - **Đặt linh kiện ngay trên ảnh.** Bấm hai chân là cả bộ chân tự khớp vào vị trí.
-- **Kho hơn 2.500 linh kiện đi kèm.** Có sơ đồ chân, symbol và footprint. Nhập thêm từ Altium hoặc KiCad.
+- **Kho hơn 3.900 linh kiện đi kèm.** Có sơ đồ chân, symbol và footprint. Nhập thêm từ Altium hoặc KiCad.
 - **Ghi kết quả đo từng chân.** Biết rõ chân nào đã đo, chân nào còn thiếu, chỗ nào nghi ngờ.
 - **Tự suy ra net và kiểm lỗi.** Xuất netlist KiCad, `netlist.json` và BoardView (GenCAD).
+- **Tra bo cạnh sơ đồ PDF.** Bấm một chân trên bo, sơ đồ nhảy đến đúng chân đó, và ngược lại.
+- **Có cả mặt bên.** Thêm tối đa năm mặt ngoài TOP và BOTTOM.
+- **Hướng dẫn sửa chữa đi cùng bo.** Đọc tệp HTML hoặc PDF theo từng phần trong tab PCB Doctor.
 - **Hướng dẫn có hình ngay trong app.** Nhấn `F1` ở bất kỳ tab nào.
 
-## Làm việc theo năm tab
+## Làm việc theo bảy tab
 
 | Tab | Việc cần làm |
 | --- | --- |
@@ -39,6 +42,8 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 | **03 Thư viện** | Tìm, nhập và duyệt linh kiện |
 | **04 Đo kiểm** | Dò thông mạch và ghi chân nào nối với chân nào |
 | **05 Netlist** | Đặt tên net, kiểm lỗi, xuất gói |
+| **06 TraceView** | Xem bo cạnh sơ đồ PDF, bấm chân ở một bên để tìm ở bên kia |
+| **07 PCB Doctor** | Đọc hướng dẫn sửa chữa theo từng cụm chức năng |
 
 <table>
 <tr>
@@ -74,6 +79,10 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 
 ![Tab Netlist](assets/05-netlist.jpg)
 
+**07 PCB Doctor**
+
+![Tab PCB Doctor](assets/07-pcb-doctor.jpg)
+
 </details>
 
 ## Cài đặt
@@ -86,7 +95,7 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 4. Nhận được tệp `.pcbrkey` thì mở lại bộ cài, chọn tệp đó rồi cài tiếp.
 5. Mở app, chọn **Trợ giúp → Mở project ví dụ…** để thử với bo MB60 đã đo xong.
 
-Hướng dẫn đầy đủ nằm trong tệp `Huong-dan-su-dung.pdf` đi kèm mỗi bản phát hành.
+Hướng dẫn nằm trong hai tệp `Huong-dan-su-dung.pdf` (ngắn) và `Huong-dan-day-du.pdf` (đầy đủ) đi kèm mỗi bản phát hành.
 
 > [!NOTE]
 > Bộ cài chưa có chữ ký số nên Windows có thể hiện "Windows protected your PC". Hãy kiểm mã SHA-256 bên dưới, đúng thì bấm **More info** rồi **Run anyway**.
