@@ -25,6 +25,7 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 
 - **Ảnh đúng kích thước thật.** Nắn ảnh theo bốn góc bo và số đo bằng thước kẹp, căn hai mặt TOP và BOTTOM trùng nhau.
 - **Đặt linh kiện ngay trên ảnh.** Bấm hai chân là cả bộ chân tự khớp vào vị trí.
+- **Tự tạo linh kiện mới trong một phút.** Khoanh thân, bấm vài chân, app tạo đủ chân, footprint và symbol. Không cần biết Altium hay KiCad.
 - **Kho hơn 3.900 linh kiện đi kèm.** Có sơ đồ chân, symbol và footprint. Nhập thêm từ Altium hoặc KiCad.
 - **Ghi kết quả đo từng chân.** Biết rõ chân nào đã đo, chân nào còn thiếu, chỗ nào nghi ngờ.
 - **Tự suy ra net và kiểm lỗi.** Xuất netlist KiCad, `netlist.json` và BoardView (GenCAD).
@@ -38,7 +39,7 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 | Tab | Việc cần làm |
 | --- | --- |
 | **01 Ảnh** | Nhập ảnh hai mặt bo, đặt góc, nhập kích thước |
-| **02 Linh kiện** | Khoanh linh kiện, lấy bộ chân từ kho |
+| **02 Linh kiện** | Khoanh linh kiện, lấy bộ chân từ kho hoặc tạo mới ngay trên ảnh |
 | **03 Thư viện** | Tìm, nhập và duyệt linh kiện |
 | **04 Đo kiểm** | Dò thông mạch và ghi chân nào nối với chân nào |
 | **05 Netlist** | Đặt tên net, kiểm lỗi, xuất gói |
@@ -55,6 +56,12 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 <td><img src="assets/buoc-4-xuat-netlist.gif" alt="Xuất netlist"><br><b>4. Xuất netlist</b></td>
 </tr>
 </table>
+
+### Linh kiện chưa có trong kho
+
+Bấm **Tạo linh kiện** ở tab 02, khoanh thân, rồi bấm những chân mà hình bên trái tô đỏ.
+
+![Dải hướng dẫn tạo linh kiện, chân cần bấm có màu đỏ](assets/tao-linh-kien.png)
 
 <details>
 <summary><b>Xem ảnh từng tab</b></summary>
@@ -95,7 +102,7 @@ Bạn có một bo mạch nhưng không có sơ đồ. APR giúp bạn đi từ 
 4. Nhận được tệp `.pcbrkey` thì mở lại bộ cài, chọn tệp đó rồi cài tiếp.
 5. Mở app, chọn **Trợ giúp → Mở project ví dụ…** để thử với bo MB60 đã đo xong.
 
-Hướng dẫn nằm trong hai tệp `Huong-dan-su-dung.pdf` (ngắn) và `Huong-dan-day-du.pdf` (đầy đủ) đi kèm mỗi bản phát hành.
+Hướng dẫn nằm trong ba tệp `Huong-dan-su-dung.pdf` (ngắn), `Huong-dan-tao-linh-kien.pdf` (tạo linh kiện mới) và `Huong-dan-day-du.pdf` (đầy đủ) đi kèm mỗi bản phát hành.
 
 > [!NOTE]
 > Bộ cài chưa có chữ ký số nên Windows có thể hiện "Windows protected your PC". Hãy kiểm mã SHA-256 bên dưới, đúng thì bấm **More info** rồi **Run anyway**.

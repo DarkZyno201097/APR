@@ -1,5 +1,24 @@
 # Lịch sử phiên bản
 
+## v1.5.0 · 02/01/2027
+
+**Tạo linh kiện dễ hơn nhiều**
+
+- **Nút Tạo linh kiện ở tab 02:** khoanh thân, gõ mã, bấm vài chân theo hình chỉ dẫn. App tự tạo đủ chân, footprint và symbol, lưu vào kho. Không cần biết Altium hay KiCad, không phải sang tab 03.
+- Mã đã có trong kho thì bấm **Dùng mẫu trong kho**, khỏi chấm chân. Gõ chữ Nga hay Latin đều tìm ra.
+- Linh kiện đã khoanh mà chưa có chân: bấm **Chấm vài chân trên ảnh** ở khung **Còn thiếu**.
+- Có tài liệu riêng: `Huong-dan-tao-linh-kien.pdf`.
+
+**Xoay linh kiện và chân 1**
+
+- **Chỉ chân 1** (`K`): bấm vào chân 1 thật trên ảnh, linh kiện tự xoay cho khớp.
+- **Xoay 90°** (`G`), hoặc nút xoay cạnh ô khóa chân đầu.
+- Khoanh cả chân lẫn thân không còn làm vỏ SO-8, TSSOP và một số vỏ dẹt bị xoay lệch 90°.
+
+**Thêm footprint ở tab 03**
+
+- Nút không còn mờ mà không rõ lý do. Ảnh chưa có kích thước thật thì app nói rõ và đưa bạn tới tab 01.
+
 ## v1.4.0 · 28/12/2026
 
 **Tính năng mới**

@@ -20,6 +20,7 @@ You have a board but no schematic. APR takes you from photos to a netlist and ke
 
 - **True-scale photos.** Straighten each photo from the board corners and its measured size, then align TOP and BOTTOM.
 - **Parts placed on the photo.** Click two pins and the whole footprint snaps into place.
+- **New parts in about a minute.** Outline the body and click a few pins: pins, footprint and symbol are made for you.
 - **More than 3,900 parts included**, with pinouts, symbols and footprints. Import more from Altium or KiCad.
 - **Pin-by-pin measurements.** See what is done, what is missing and what looks wrong.
 - **Nets inferred and checked.** Export a KiCad netlist, `netlist.json` and BoardView (GenCAD).
