@@ -12,22 +12,40 @@
 
 </div>
 
-![Measurement tab with the finished MB60 example board](assets/do-kiem-toi.jpg)
+![Measurement tab of APR 1.5.1 with the finished MB60 example board](assets/trang-dau.jpg)
 
 ## What it does
 
-You have a board but no schematic. APR takes you from photos to a netlist and keeps the measurement behind every connection. It runs entirely on your computer and needs no network. The interface is in Vietnamese.
+You have a board but no schematic. APR takes you from photos to a netlist, keeps the measurement behind every connection, and then helps you find your way around the board while repairing it. It runs entirely on your computer and needs no network. The interface is in Vietnamese, with light and dark themes.
 
-- **True-scale photos.** Straighten each photo from the board corners and its measured size, then align TOP and BOTTOM.
-- **Parts placed on the photo.** Click two pins and the whole footprint snaps into place.
-- **New parts in about a minute.** Outline the body and click a few pins: pins, footprint and symbol are made for you.
-- **More than 3,900 parts included**, with pinouts, symbols and footprints. Import more from Altium or KiCad.
-- **Pin-by-pin measurements.** See what is done, what is missing and what looks wrong.
-- **Nets inferred and checked.** Export a KiCad netlist, `netlist.json` and BoardView (GenCAD).
-- **Board next to schematic PDF.** Click a pin on either side to find it on the other.
-- **Side faces.** Add up to five faces besides TOP and BOTTOM.
-- **Repair guides next to the board.** Read HTML or PDF guides part by part in the PCB Doctor tab.
+| Tab | What you do there |
+| --- | --- |
+| **01 Photos** | Load both sides, set the board corners and real size; add up to five side faces |
+| **02 Parts** | Outline parts, take pins from the library or make a new part on the photo |
+| **03 Library** | Search, import and approve more than 3,900 parts |
+| **04 Measure** | Probe continuity and record which pins connect |
+| **05 Netlist** | Name nets, check for problems, export |
+| **06 TraceView** | See the board next to a schematic PDF and click either side to find the other |
+| **07 PCB Doctor** | Read HTML or PDF repair guides part by part |
+
+- **New parts without Altium or KiCad skills.** Outline the body and click a few pins: pins, symbol and footprint are made and saved for the next board.
+- **Rows follow your outline.** If pin 1 is in the wrong place, press `K` and click the real pin 1.
+- **Measurements with evidence.** Colours show what is done, missing or doubtful, and the history stays.
+- **Exports** a KiCad netlist, `netlist.json`, the board's libraries and BoardView (GenCAD). Libraries import from Altium or KiCad.
 - **Illustrated help in the app.** Press `F1` on any tab.
+
+![New-part guide: the pin to click is red](assets/tao-linh-kien.png)
+
+<table>
+<tr>
+<td width="50%"><img src="assets/02-linh-kien.jpg" alt="Parts tab"><br><b>02 Parts</b></td>
+<td width="50%"><img src="assets/04-do-kiem.jpg" alt="Measure tab"><br><b>04 Measure</b></td>
+</tr>
+<tr>
+<td><img src="assets/05-netlist.jpg" alt="Netlist tab"><br><b>05 Netlist</b></td>
+<td><img src="assets/06-traceview.jpg" alt="TraceView with a sample schematic"><br><b>06 TraceView</b> (sample schematic)</td>
+</tr>
+</table>
 
 ## Install
 

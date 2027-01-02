@@ -1,5 +1,21 @@
 # Lịch sử phiên bản
 
+## v1.5.1 · 02/01/2027
+
+**Hàng chân nằm đúng theo khung khoanh**
+
+- Dùng lại mẫu do app tạo từ bo khác, hoặc mẫu trong kho ghi kích thước gồm cả chân, không còn kéo hàng chân lệch 90° so với khung bạn khoanh. Thân gần vuông vẫn có thể nhầm chiều, khi đó nhấn `K`.
+- Góc chân 1 khóa trước khi gán mã từ kho giờ được giữ.
+- Đặt xong, app nhắc cách sửa khi chân 1 sai chỗ: nhấn `K` rồi bấm vào chân 1 thật.
+
+**Giao diện**
+
+- Nút **Tạo linh kiện** chuyển sang góc trên bên phải ảnh. Góc trái chỉ còn các nút xem mặt bo.
+
+**Cần biết**
+
+- Linh kiện đã đặt lệch từ trước không tự đổi. Chọn nó rồi nhấn `K` hoặc `G`, hoặc xóa và khoanh lại.
+
 ## v1.5.0 · 02/01/2027
 
 **Tạo linh kiện dễ hơn nhiều**

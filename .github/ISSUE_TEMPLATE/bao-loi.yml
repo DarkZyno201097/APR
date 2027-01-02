@@ -12,7 +12,7 @@ body:
     attributes:
       label: Phiên bản
       description: Số trên thanh tiêu đề của app
-      placeholder: v1.1.0
+      placeholder: v1.5.1
     validations:
       required: true
   - type: textarea
